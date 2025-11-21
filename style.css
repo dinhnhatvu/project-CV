@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Setting Up */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-one: #515C51;
+    --color-two: #303730;
+
+    --color-text-one: #FFFFFF;
+    --color-text-two: #000000;
+
+    --font: "Inter", sans-serif;
+}
+
+body {
+    font-family: var(--font);
+    color: var(--color-text);
+    background: #282828;
+}
+
+.title-section {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.title-section .title-badge-1 {
+    background: var(--color-one);
+    padding: 12px 12px;
+    border-radius: 20px;
+}
+
+.title-section .title-line-1 {
+    flex-grow: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+    margin-left: 5px;
+}
+
+.title-section .title-badge-2 {
+    background: var(--color-two);
+    padding: 12px 12px;
+    border-radius: 20px;
+    color: var(--color-text-one);
+}
+
+.title-section .title-line-2 {
+    flex-grow: 1;
+    height: 1px;
+    background: rgba(0, 0, 0, 0.3);
+    margin-left: 5px;
+}
+
+a:active, a:visited {
+    color: var(--color-text-two);
+    text-decoration: none;
+}
+/* End Setting Up */
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #FFF;
+}
+
+.container .inner-wrap {
+    display: flex;
+}
+
+/* Left Side */
+.container .left-side {
+    width: 33%;
+    background: var(--color-one);
+    color: var(--color-text-one);
+}
+
+/* Profile */
+.left-side .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.profile .profile-img {
+    width: 200px;
+    height: 200px;
+}
+
+.profile .profile-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 5px solid #899089;
+}
+.profile h2 {
+    margin-top: 20px;
+    font-size: 24px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 600;
+}
+
+.profile h2 span {
+    font-size: 18px;
+    font-weight: 300;
+}
+
+/* Contact Info */
+.left-side .info {
+    background: var(--color-two);
+    padding: 20px;
+    height: 73.5%;
+}
+
+.info ul li {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.info ul li:nth-child(1) {
+    margin-top: 0;
+}
+
+.info .icon {
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+/* Education */
+.education-desc {
+    display: flex;
+    flex-direction: column;
+}
+
+.education-desc span {
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* Skills */
+
+/* End Left Side */
+
+.container .right-side {
+    width: 67%;
+    background: var(#FFF);
+    color: var(--color-text-two);
+    padding: 10px 20px;
+}
+
+/* Work Experience */
+.work-experience-desc .inner-wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.work-experience-desc span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Certificate */
+.certificate-lists .inner-wrap {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.certificate-lists .inner-wrap .time {
+    font-weight: 600;
+    margin-right: 30px;
+}
+
+/* Interest */
+.interest-lists {
+    display: flex;
+    flex-direction: column;
+}
+
+.interest-lists .interest-item {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.interest-lists .interest-item i {
+    margin-right: 8px;
+}
+
+/* Social */
+.social-lists {
+    display: flex;
+    flex-direction: column;
+}
+
+.social-lists .social-item {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.social-lists .social-item i {
+    margin-right: 8px;
+}
+
+.social-lists a {
+    text-decoration: none;
+    color: var(--color-text-two);
+}
+
+.social-lists a:hover {
+    color: #ff7613;
+}
+
+
+
